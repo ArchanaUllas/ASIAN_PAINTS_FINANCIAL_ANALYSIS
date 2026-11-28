@@ -3,6 +3,7 @@ Asian Paints – Financial Performance Analysis
 Project Overview
 
 This project analyses the financial performance of Asian Paints using Microsoft Power BI.
+**Note:** All financial figures relating to Revenue, EBITDA, EBIT, PAT and other income statement items are presented in ₹ Crores. Per-share data, including Share Price and EPS, along with percentage-based financial ratios such as ROE, ROCE and Profit Margins, are presented in their respective standard units. All figures are based on the reported financial data of the company.
 
 Objectives
 
